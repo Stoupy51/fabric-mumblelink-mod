@@ -39,8 +39,8 @@
   },
   "depends": {
     "fabricloader": ">=0.18.5",
-    "fabric-api": ">=0.161.0+26.3",
-    "minecraft": "26.3.x"
+    "fabric-api": ">=0.169.3+26.4",
+    "minecraft": "26.4.x"
   },
   "suggests": {
     "modmenu": ">=4.0.0"

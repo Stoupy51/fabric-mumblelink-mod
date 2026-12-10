@@ -7,12 +7,12 @@ plugins {
     java
     idea
     `maven-publish`
-    id("net.fabricmc.fabric-loom") version "1.15.+"
+    id("net.fabricmc.fabric-loom") version "1.20.1"
     id("com.github.ben-manes.versions") version "0.42.0"
     id("com.modrinth.minotaur") version "2.+"
     id("com.diffplug.spotless") version "7.+"
-    kotlin("jvm") version "2.4.20"
-    kotlin("plugin.serialization") version "2.4.20"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("org.shipkit.shipkit-auto-version") version "1.+"
     id("org.shipkit.shipkit-changelog") version "1.+"
     id("org.shipkit.shipkit-github-release") version "1.+"
